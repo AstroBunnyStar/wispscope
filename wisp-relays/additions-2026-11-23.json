@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-11-23T05:36:07.319Z",
+  "note": "Weekly discovery pass 2026-11-23: strict HTTP probe plus launcher-shaped Minecraft probe, folded in by merge-additions.mjs.",
+  "relays": [
+    {
+      "name": "zayds.wispbyte.app",
+      "url": "wss://zayds.wispbyte.app/",
+      "group": "independent",
+      "baseline": 908,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "lms.uacsnetwork.org",
+      "url": "wss://lms.uacsnetwork.org/api",
+      "group": "alias",
+      "baseline": 121,
+      "mc": true,
+      "backend": "Zakaon"
+    }
+  ],
+  "compat": [
+    {
+      "url": "wss://zayds.wispbyte.app/",
+      "name": "zayds.wispbyte.app",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16085,
+      "latencyMs": 1205,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    }
+  ]
+}

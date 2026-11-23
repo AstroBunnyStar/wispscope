@@ -1061,3 +1061,5 @@ wss://pgis-wisp.getvoroa.com/
 wss://truffled.shop/wisp/
 wss://wisp.webmc.fun/
 wss://deathclient-eaglercraft.onrender.com/
+wss://zayds.wispbyte.app/
+wss://lms.uacsnetwork.org/api

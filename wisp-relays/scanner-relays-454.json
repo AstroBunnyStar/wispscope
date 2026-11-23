@@ -4194,5 +4194,23 @@
     "mc": true,
     "backend": "Vela Wisp (Render)",
     "id": "alias-404"
+  },
+  {
+    "name": "zayds.wispbyte.app",
+    "url": "wss://zayds.wispbyte.app/",
+    "group": "independent",
+    "baseline": 908,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-58"
+  },
+  {
+    "name": "lms.uacsnetwork.org",
+    "url": "wss://lms.uacsnetwork.org/api",
+    "group": "alias",
+    "baseline": 121,
+    "mc": true,
+    "backend": "Zakaon",
+    "id": "alias-405"
   }
 ]

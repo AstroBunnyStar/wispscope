@@ -1,0 +1,269 @@
+{
+  "generatedAt": "2026-12-07T05:34:03.043Z",
+  "note": "Weekly discovery pass 2026-12-07: strict HTTP probe plus launcher-shaped Minecraft probe, folded in by merge-additions.mjs.",
+  "relays": [
+    {
+      "name": "wisp.ttysvc.cc",
+      "url": "wss://wisp.ttysvc.cc/",
+      "group": "independent",
+      "baseline": 99,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "prox.t4ctica1yt.workers.dev",
+      "url": "wss://prox.t4ctica1yt.workers.dev/wisp",
+      "group": "independent",
+      "baseline": 222,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "h6b9916.crazyboulder.org",
+      "url": "wss://h6b9916.crazyboulder.org/wisp",
+      "group": "independent",
+      "baseline": 259,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "cdn.dbihm.com",
+      "url": "wss://cdn.dbihm.com/wisp",
+      "group": "independent",
+      "baseline": 264,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "cdn.xn--4k0b710b2to.xyz",
+      "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp",
+      "group": "independent",
+      "baseline": 314,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "whatthesigmund.govt.hu",
+      "url": "wss://whatthesigmund.govt.hu/wisp",
+      "group": "independent",
+      "baseline": 337,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "h9bd871.govt.hu",
+      "url": "wss://h9bd871.govt.hu/wisp",
+      "group": "independent",
+      "baseline": 339,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "hf37beb.gsemma.com",
+      "url": "wss://hf37beb.gsemma.com/wisp",
+      "group": "independent",
+      "baseline": 493,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "hf5948e.eclipsecastello.net",
+      "url": "wss://hf5948e.eclipsecastello.net/wisp",
+      "group": "independent",
+      "baseline": 523,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "wisp.chedar.dev",
+      "url": "wss://wisp.chedar.dev/",
+      "group": "independent",
+      "baseline": 556,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "shasta-lite.vercel.app",
+      "url": "wss://shasta-lite.vercel.app/wisp",
+      "group": "independent",
+      "baseline": 1152,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "wisp.baby",
+      "url": "wss://wisp.baby/",
+      "group": "alias",
+      "baseline": 367,
+      "mc": true,
+      "backend": "Fracital holyWisp"
+    }
+  ],
+  "compat": [
+    {
+      "url": "wss://wisp.ttysvc.cc/",
+      "name": "wisp.ttysvc.cc",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "CubeCraft",
+      "mcVersion": "§f§f§fWe support: 1.20-1.21",
+      "mcPlayers": 340,
+      "latencyMs": 437,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://prox.t4ctica1yt.workers.dev/wisp",
+      "name": "prox.t4ctica1yt.workers.dev",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16866,
+      "latencyMs": 683,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://h6b9916.crazyboulder.org/wisp",
+      "name": "h6b9916.crazyboulder.org",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16868,
+      "latencyMs": 371,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://cdn.dbihm.com/wisp",
+      "name": "cdn.dbihm.com",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16868,
+      "latencyMs": 426,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp",
+      "name": "cdn.xn--4k0b710b2to.xyz",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16866,
+      "latencyMs": 371,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://whatthesigmund.govt.hu/wisp",
+      "name": "whatthesigmund.govt.hu",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16868,
+      "latencyMs": 388,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://h9bd871.govt.hu/wisp",
+      "name": "h9bd871.govt.hu",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16866,
+      "latencyMs": 332,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://hf37beb.gsemma.com/wisp",
+      "name": "hf37beb.gsemma.com",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16868,
+      "latencyMs": 247,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://hf5948e.eclipsecastello.net/wisp",
+      "name": "hf5948e.eclipsecastello.net",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16868,
+      "latencyMs": 240,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://wisp.chedar.dev/",
+      "name": "wisp.chedar.dev",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16866,
+      "latencyMs": 604,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://shasta-lite.vercel.app/wisp",
+      "name": "shasta-lite.vercel.app",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 16873,
+      "latencyMs": 1192,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    }
+  ]
+}

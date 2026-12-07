@@ -4212,5 +4212,113 @@
     "mc": true,
     "backend": "Zakaon",
     "id": "alias-405"
+  },
+  {
+    "name": "wisp.ttysvc.cc",
+    "url": "wss://wisp.ttysvc.cc/",
+    "group": "independent",
+    "baseline": 99,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-59"
+  },
+  {
+    "name": "prox.t4ctica1yt.workers.dev",
+    "url": "wss://prox.t4ctica1yt.workers.dev/wisp",
+    "group": "independent",
+    "baseline": 222,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-60"
+  },
+  {
+    "name": "h6b9916.crazyboulder.org",
+    "url": "wss://h6b9916.crazyboulder.org/wisp",
+    "group": "independent",
+    "baseline": 259,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-61"
+  },
+  {
+    "name": "cdn.dbihm.com",
+    "url": "wss://cdn.dbihm.com/wisp",
+    "group": "independent",
+    "baseline": 264,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-62"
+  },
+  {
+    "name": "cdn.xn--4k0b710b2to.xyz",
+    "url": "wss://cdn.xn--4k0b710b2to.xyz/wisp",
+    "group": "independent",
+    "baseline": 314,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-63"
+  },
+  {
+    "name": "whatthesigmund.govt.hu",
+    "url": "wss://whatthesigmund.govt.hu/wisp",
+    "group": "independent",
+    "baseline": 337,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-64"
+  },
+  {
+    "name": "h9bd871.govt.hu",
+    "url": "wss://h9bd871.govt.hu/wisp",
+    "group": "independent",
+    "baseline": 339,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-65"
+  },
+  {
+    "name": "hf37beb.gsemma.com",
+    "url": "wss://hf37beb.gsemma.com/wisp",
+    "group": "independent",
+    "baseline": 493,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-66"
+  },
+  {
+    "name": "hf5948e.eclipsecastello.net",
+    "url": "wss://hf5948e.eclipsecastello.net/wisp",
+    "group": "independent",
+    "baseline": 523,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-67"
+  },
+  {
+    "name": "wisp.chedar.dev",
+    "url": "wss://wisp.chedar.dev/",
+    "group": "independent",
+    "baseline": 556,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-68"
+  },
+  {
+    "name": "shasta-lite.vercel.app",
+    "url": "wss://shasta-lite.vercel.app/wisp",
+    "group": "independent",
+    "baseline": 1152,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-69"
+  },
+  {
+    "name": "wisp.baby",
+    "url": "wss://wisp.baby/",
+    "group": "alias",
+    "baseline": 367,
+    "mc": true,
+    "backend": "Fracital holyWisp",
+    "id": "alias-406"
   }
 ]

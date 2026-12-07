@@ -1063,3 +1063,15 @@ wss://wisp.webmc.fun/
 wss://deathclient-eaglercraft.onrender.com/
 wss://zayds.wispbyte.app/
 wss://lms.uacsnetwork.org/api
+wss://wisp.ttysvc.cc/
+wss://prox.t4ctica1yt.workers.dev/wisp
+wss://h6b9916.crazyboulder.org/wisp
+wss://cdn.dbihm.com/wisp
+wss://cdn.xn--4k0b710b2to.xyz/wisp
+wss://whatthesigmund.govt.hu/wisp
+wss://h9bd871.govt.hu/wisp
+wss://hf37beb.gsemma.com/wisp
+wss://hf5948e.eclipsecastello.net/wisp
+wss://wisp.chedar.dev/
+wss://shasta-lite.vercel.app/wisp
+wss://wisp.baby/

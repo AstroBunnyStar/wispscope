@@ -1075,3 +1075,8 @@ wss://hf5948e.eclipsecastello.net/wisp
 wss://wisp.chedar.dev/
 wss://shasta-lite.vercel.app/wisp
 wss://wisp.baby/
+wss://itcode.vip/api
+wss://itcode.fyi/api
+wss://stomp.fracit.al/pipe
+wss://wisp.baby/wisp
+wss://krunk.io/ws

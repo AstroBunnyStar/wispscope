@@ -1033,5 +1033,35 @@
     "originStatus": 101,
     "controlStatus": null,
     "classification": "ok"
+  },
+  {
+    "url": "wss://itcode.vip/api",
+    "name": "itcode.vip",
+    "ok": true,
+    "mcOk": true,
+    "note": "mc-status-ok",
+    "wispVersion": 1,
+    "mcTarget": "Hypixel",
+    "mcVersion": "Requires MC 1.8 / 1.21",
+    "mcPlayers": 19472,
+    "latencyMs": 402,
+    "originStatus": 101,
+    "controlStatus": null,
+    "classification": "ok"
+  },
+  {
+    "url": "wss://itcode.fyi/api",
+    "name": "itcode.fyi",
+    "ok": true,
+    "mcOk": true,
+    "note": "mc-status-ok",
+    "wispVersion": 1,
+    "mcTarget": "Hypixel",
+    "mcVersion": "Requires MC 1.8 / 1.21",
+    "mcPlayers": 19472,
+    "latencyMs": 388,
+    "originStatus": 101,
+    "controlStatus": null,
+    "classification": "ok"
   }
 ]

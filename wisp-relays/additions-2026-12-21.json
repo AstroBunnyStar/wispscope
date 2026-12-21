@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-12-21T11:53:28.789Z",
+  "note": "Weekly discovery pass 2026-12-21: strict HTTP probe plus launcher-shaped Minecraft probe, folded in by merge-additions.mjs.",
+  "relays": [
+    {
+      "name": "itcode.vip",
+      "url": "wss://itcode.vip/api",
+      "group": "independent",
+      "baseline": 540,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "itcode.fyi",
+      "url": "wss://itcode.fyi/api",
+      "group": "independent",
+      "baseline": 606,
+      "mc": true,
+      "eagler": "ok"
+    },
+    {
+      "name": "stomp.fracit.al",
+      "url": "wss://stomp.fracit.al/pipe",
+      "group": "alias",
+      "baseline": 861,
+      "mc": true,
+      "backend": "Fracital holyWisp"
+    },
+    {
+      "name": "wisp.baby",
+      "url": "wss://wisp.baby/wisp",
+      "group": "alias",
+      "baseline": 881,
+      "mc": true,
+      "backend": "Fracital holyWisp"
+    },
+    {
+      "name": "krunk.io",
+      "url": "wss://krunk.io/ws",
+      "group": "alias",
+      "baseline": 991,
+      "mc": true,
+      "backend": "Fracital holyWisp"
+    }
+  ],
+  "compat": [
+    {
+      "url": "wss://itcode.vip/api",
+      "name": "itcode.vip",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 19472,
+      "latencyMs": 402,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    },
+    {
+      "url": "wss://itcode.fyi/api",
+      "name": "itcode.fyi",
+      "ok": true,
+      "mcOk": true,
+      "note": "mc-status-ok",
+      "wispVersion": 1,
+      "mcTarget": "Hypixel",
+      "mcVersion": "Requires MC 1.8 / 1.21",
+      "mcPlayers": 19472,
+      "latencyMs": 388,
+      "originStatus": 101,
+      "controlStatus": null,
+      "classification": "ok"
+    }
+  ]
+}

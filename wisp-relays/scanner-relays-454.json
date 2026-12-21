@@ -4320,5 +4320,50 @@
     "mc": true,
     "backend": "Fracital holyWisp",
     "id": "alias-406"
+  },
+  {
+    "name": "itcode.vip",
+    "url": "wss://itcode.vip/api",
+    "group": "independent",
+    "baseline": 540,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-70"
+  },
+  {
+    "name": "itcode.fyi",
+    "url": "wss://itcode.fyi/api",
+    "group": "independent",
+    "baseline": 606,
+    "mc": true,
+    "eagler": "ok",
+    "id": "ind-71"
+  },
+  {
+    "name": "stomp.fracit.al",
+    "url": "wss://stomp.fracit.al/pipe",
+    "group": "alias",
+    "baseline": 861,
+    "mc": true,
+    "backend": "Fracital holyWisp",
+    "id": "alias-407"
+  },
+  {
+    "name": "wisp.baby",
+    "url": "wss://wisp.baby/wisp",
+    "group": "alias",
+    "baseline": 881,
+    "mc": true,
+    "backend": "Fracital holyWisp",
+    "id": "alias-408"
+  },
+  {
+    "name": "krunk.io",
+    "url": "wss://krunk.io/ws",
+    "group": "alias",
+    "baseline": 991,
+    "mc": true,
+    "backend": "Fracital holyWisp",
+    "id": "alias-409"
   }
 ]

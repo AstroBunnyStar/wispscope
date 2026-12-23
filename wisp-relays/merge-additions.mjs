@@ -34,9 +34,10 @@ const compatUrls = new Set(compat.map((r) => key(r.url)));
 let nextIndep = Math.max(0, ...data.filter((r) => /^ind-\d+$/.test(r.id)).map((r) => Number(r.id.slice(4))));
 let nextAlias = Math.max(0, ...data.filter((r) => /^alias-\d+$/.test(r.id)).map((r) => Number(r.id.slice(6))));
 
-const indFiles = fs.readdirSync(DIR).filter((f) => /^independent-\d+\.txt$/.test(f));
-const indFile = indFiles.sort((a, b) => Number(a.match(/\d+/)[0]) - Number(b.match(/\d+/)[0])).pop();
-const independent = fs.readFileSync(path.join(DIR, indFile), 'utf8').split(/\r?\n/).filter(Boolean);
+// Derive the list from the dataset instead of the highest-numbered snapshot:
+// when relays are dropped the count can go down, and an older snapshot with a
+// larger number in its filename must not resurrect removed relays.
+const independent = data.filter((r) => r.group === 'independent').map((r) => r.url);
 const indSet = new Set(independent.map(key));
 
 const additions = fs.readdirSync(DIR).filter((f) => /^additions-.*\.json$/.test(f)).sort();
@@ -84,9 +85,13 @@ for (const url of newUrls) {
 if (addedRelays || addedEvidence) {
   fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + '\n');
   fs.writeFileSync(COMPAT, JSON.stringify(compat, null, 2) + '\n');
-  // A new snapshot alongside the older ones: this repository keeps every
-  // independent-<n>.txt as history rather than replacing the previous list.
-  fs.writeFileSync(path.join(DIR, 'independent-' + independent.length + '.txt'), independent.join('\n') + '\n');
+}
+// The snapshot for the current count must match the dataset even when only
+// removals happened (no additions).
+const indPath = path.join(DIR, 'independent-' + independent.length + '.txt');
+const indText = independent.join('\n') + '\n';
+if (!fs.existsSync(indPath) || fs.readFileSync(indPath, 'utf8') !== indText) {
+  fs.writeFileSync(indPath, indText);
 }
 if (poolAdded) fs.writeFileSync(TOTAL, verified.join('\n') + '\n');
 

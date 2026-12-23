@@ -335,7 +335,7 @@
   .gust-intro .kicker { font-size: 9px; letter-spacing: .1em; }
   .gust-intro h2 { margin: 5px 0 3px; font-size: 14px; letter-spacing: -.01em; }
   .gust-intro p { margin: 0; color: var(--faint); font-family: var(--mono); font-size: 9px; line-height: 1.5; }
-  .gust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-width: 0; }
+  .gust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; min-width: 0; }
   .ec-grid { grid-template-columns: 1fr; }
   .gust-slot { min-width: 0; padding: 8px 9px; border: 1px solid var(--line); border-radius: 5px; background: rgba(0, 0, 0, .12); }
   .gust-slot-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
@@ -345,6 +345,9 @@
   .gust-slot select { width: 100%; min-width: 0; padding: 5px 6px; border: 1px solid var(--line); border-radius: 3px; background: #0b1422; color: var(--text); font-family: var(--mono); font-size: 9px; }
   .gust-slot option { background: #0b1422; color: var(--text); }
   .gust-url { display: block; overflow: hidden; margin-top: 5px; color: var(--faint); font-family: var(--mono); font-size: 8px; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+  .gust-list-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+  .gust-list-count { color: var(--faint); font-family: var(--mono); font-size: 8px; }
+  .gust-list-note { margin: 6px 0 0; color: var(--faint); font-family: var(--mono); font-size: 8px; line-height: 1.4; }
   .ec-status { margin: 6px 0 0; color: var(--faint); font-family: var(--mono); font-size: 9px; line-height: 1.45; }
   .gust-open { white-space: nowrap; text-decoration: none; }
   .panel {
@@ -738,12 +741,12 @@
           first HTTP response byte comes back. No server, no mocks — just your browser and the relays.
         </p>
         <div class="actions">
-          <button class="btn primary" id="scanAllBtn"><span class="btn-icon">▶</span> Scan all <b>453</b></button>
-          <button class="btn" id="scanIndependentBtn">Independent <b>52</b></button>
+          <button class="btn primary" id="scanAllBtn"><span class="btn-icon">▶</span> Scan all <b id="countAll">401</b></button>
+          <button class="btn" id="scanIndependentBtn">Independent <b id="countIndependent">57</b></button>
           <button class="btn quiet" id="stopBtn" disabled>Stop</button>
         </div>
         <div class="scan-status">
-          <div class="scan-meta"><span id="scanLabel">Ready to scan</span><span id="scanCount">0 / 453</span></div>
+          <div class="scan-meta"><span id="scanLabel">Ready to scan</span><span id="scanCount">0 / 401</span></div>
           <div class="progress"><span id="progressBar"></span></div>
         </div>
       </div>
@@ -752,7 +755,7 @@
         <article class="stat">
           <div class="stat-head"><span>Working</span><span class="dot" id="dotWorking"></span></div>
           <strong id="statWorking">0</strong>
-          <small id="statWorkingSub">of 453 URLs</small>
+          <small id="statWorkingSub">of 401 URLs</small>
         </article>
         <article class="stat fastest">
           <div class="stat-head"><span>Fastest now</span><span class="dot green"></span></div>
@@ -761,12 +764,12 @@
         </article>
         <article class="stat independent">
           <div class="stat-head"><span>Independent</span><span class="dot" id="dotIndependent"></span></div>
-          <strong id="statIndependent">0 / 52</strong>
+          <strong id="statIndependent">0 / 57</strong>
           <small>distinct endpoints</small>
         </article>
         <article class="stat aliases">
           <div class="stat-head"><span>Aliases</span><span class="dot" id="dotAliases"></span></div>
-          <strong id="statAliases">0 / 401</strong>
+          <strong id="statAliases">0 / 344</strong>
           <small>shared backend hostnames</small>
         </article>
       </div>
@@ -775,28 +778,39 @@
     <section class="panel gust-panel" aria-labelledby="gustTitle">
       <div class="gust-intro">
         <div class="kicker"><span class="kicker-line"></span>Use with GUST</div>
-        <h2 id="gustTitle">Two relays, ready to paste.</h2>
-        <p>GUST takes one primary and one fallback. Copy each URL into Settings.</p>
+        <h2 id="gustTitle">WISP relays for GUST's pool.</h2>
+        <p>GUST uses WISP (wss://) and Bare v3 (https://). These relays are WISP only. Path: Settings → Connection.</p>
       </div>
       <div class="gust-grid">
         <div class="gust-slot">
           <div class="gust-slot-head">
-            <span class="gust-role">Primary</span>
+            <span class="gust-role">WISP Server URL</span>
             <button class="gust-copy" type="button" data-gust-copy="gustPrimary">Copy</button>
           </div>
-          <select id="gustPrimary" aria-label="GUST primary relay"></select>
+          <select id="gustPrimary" aria-label="GUST WISP server relay"></select>
           <code class="gust-url" id="gustPrimaryUrl"></code>
         </div>
         <div class="gust-slot">
           <div class="gust-slot-head">
-            <span class="gust-role">Fallback</span>
+            <span class="gust-role">Fallback WISP Server</span>
             <button class="gust-copy" type="button" data-gust-copy="gustFallback">Copy</button>
           </div>
-          <select id="gustFallback" aria-label="GUST fallback relay"></select>
+          <select id="gustFallback" aria-label="GUST fallback WISP relay"></select>
           <code class="gust-url" id="gustFallbackUrl"></code>
         </div>
+        <div class="gust-slot">
+          <div class="gust-slot-head">
+            <span class="gust-role">Pool list (.txt)</span>
+            <span class="gust-list-count" id="gustListCount"></span>
+          </div>
+          <div class="gust-list-actions">
+            <button class="gust-copy" type="button" id="gustCopyList">Copy list</button>
+            <button class="gust-copy" type="button" id="gustDownloadList">Download .txt</button>
+          </div>
+          <p class="gust-list-note">One wss:// URL per line. Import it under Server Pool &amp; List (WISP + Bare) → Upload File.</p>
+        </div>
       </div>
-      <a class="btn tiny gust-open" href="https://cdn.jsdelivr.net/gh/nautilus-os/GUST@latest/svg/site.svg" target="_blank" rel="noopener noreferrer">Open GUST ↗</a>
+      <a class="btn tiny gust-open" href="https://github.com/nautilus-os/GUST" target="_blank" rel="noopener noreferrer">Get GUST ↗</a>
     </section>
 
     <section class="panel gust-panel" aria-labelledby="ecTitle">
@@ -821,14 +835,14 @@
 
     <div class="warning">
       <span class="warn-icon">!</span>
-      <p><strong>401 of these URLs are aliases across a few shared backends.</strong> They are useful as fallback hostnames, but they are not independent routes. Use the 52 independent endpoints for real redundancy; the alias leaderboard is effectively a handful of servers measured through many names.<span class="origin-note">Some relays also reject a foreign browser Origin (HTTP 400/403) even though they work in Wispcraft or Penumbra; those show as failed in this browser-only test.</span></p>
+      <p><strong><span id="aliasWarnCount">344</span> of these URLs are aliases across a few shared backends.</strong> They are useful as fallback hostnames, but they are not independent routes. Use the <span id="indepWarnCount">57</span> independent endpoints for real redundancy; the alias leaderboard is effectively a handful of servers measured through many names.<span class="origin-note">Some relays also reject a foreign browser Origin (HTTP 400/403) even though they work in Wispcraft or Penumbra; those show as failed in this browser-only test.</span></p>
     </div>
 
     <section class="panel toolbar">
       <div class="tabs" role="tablist" aria-label="Relay filters">
-        <button class="tab active" data-filter="all" role="tab">All <span>453</span></button>
-        <button class="tab" data-filter="independent" role="tab">Independent <span>52</span></button>
-        <button class="tab" data-filter="alias" role="tab">Aliases <span>401</span></button>
+        <button class="tab active" data-filter="all" role="tab">All <span id="tabAllCount">401</span></button>
+        <button class="tab" data-filter="independent" role="tab">Independent <span id="tabIndepCount">57</span></button>
+        <button class="tab" data-filter="alias" role="tab">Aliases <span id="tabAliasCount">344</span></button>
         <button class="tab" data-filter="working" role="tab">Working <span id="tabWorking">0</span></button>
         <button class="tab" data-filter="failed" role="tab">Failed <span id="tabFailed">0</span></button>
       </div>
@@ -859,7 +873,7 @@
       <div class="results-head">
         <div>
           <h2>Relay results</h2>
-          <p id="visibleCount">Showing 453 of 453</p>
+          <p id="visibleCount">Showing 401 of 401</p>
         </div>
         <div class="legend" aria-label="Status legend">
           <span><i class="ok"></i>working</span>
@@ -889,7 +903,7 @@
 
   <footer>
     <span>Probe target: google.com:80 · Wisp v1/v2 · first HTTP byte latency · Origin-restricted relays may fail here</span>
-    <span>Baseline: Node verification, 2026-11-09 + 2026-11-14 additions · browser results are live</span>
+    <span>Baseline: Node verification, 2026-12-23 · browser results are live</span>
   </footer>
 </div>
 
@@ -1127,6 +1141,13 @@
     $("statAliases").textContent = alias.filter((r) => r.status === "ok").length + " / " + alias.length;
     $("tabWorking").textContent = String(working.length);
     $("tabFailed").textContent = String(failed.length);
+    $("countAll").textContent = String(relays.length);
+    $("countIndependent").textContent = String(indep.length);
+    $("tabAllCount").textContent = String(relays.length);
+    $("tabIndepCount").textContent = String(indep.length);
+    $("tabAliasCount").textContent = String(alias.length);
+    $("aliasWarnCount").textContent = String(alias.length);
+    $("indepWarnCount").textContent = String(indep.length);
     $("dotWorking").className = "dot" + (working.length ? " green" : "");
     $("dotIndependent").className = "dot" + (indep.some((r) => r.status === "ok") ? " green" : "");
     $("dotAliases").className = "dot" + (alias.some((r) => r.status === "ok") ? " green" : "");
@@ -1498,11 +1519,44 @@
     document.querySelectorAll("[data-gust-copy]").forEach((button) => {
       button.addEventListener("click", async () => {
         const select = $(button.dataset.gustCopy);
-        const role = button.dataset.gustCopy === "gustPrimary" ? "Primary" : "Fallback";
+        const isPrimary = button.dataset.gustCopy === "gustPrimary";
         const ok = await copyText(select.value);
-        toast(ok ? role + " relay URL copied." : "Clipboard copy failed.");
+        toast(ok
+          ? (isPrimary
+            ? "WISP Server URL copied. Paste it in Settings → Connection → WISP Server URL."
+            : "Fallback URL copied. Paste it in Settings → Fallback → Fallback WISP Server.")
+          : "Clipboard copy failed.");
       });
     });
+
+    const poolList = independent.map((r) => r.url);
+    const poolText = poolList.join("\n") + (poolList.length ? "\n" : "");
+    const listCount = $("gustListCount");
+    if (listCount) listCount.textContent = poolList.length + " independent WISP relays";
+    const copyList = $("gustCopyList");
+    if (copyList) {
+      copyList.addEventListener("click", async () => {
+        const ok = await copyText(poolText);
+        toast(ok
+          ? "Copied " + poolList.length + " WISP URLs. Save them as a .txt file, then upload it in GUST → Settings → Connection → Import Server List (WISP / Bare)."
+          : "Clipboard copy failed.");
+      });
+    }
+    const downloadList = $("gustDownloadList");
+    if (downloadList) {
+      downloadList.addEventListener("click", () => {
+        const blob = new Blob([poolText], { type: "text/plain" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "wispscope-wisp-relays.txt";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        toast("Downloaded wispscope-wisp-relays.txt for GUST's Server Pool & List (WISP + Bare) import.");
+      });
+    }
     update();
   }
 

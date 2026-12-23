@@ -10,16 +10,6 @@
     "eagler": "ok"
   },
   {
-    "id": "ind-02",
-    "name": "Motor Cycle Part",
-    "url": "wss://motor-cycle-part.org/wisp/",
-    "group": "independent",
-    "baseline": 345,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
     "id": "ind-03",
     "name": "bare-server (Fly.io)",
     "url": "wss://bare-server.fly.dev/wisp/",
@@ -28,26 +18,6 @@
     "mc": true,
     "backend": null,
     "eagler": "ok"
-  },
-  {
-    "id": "ind-04",
-    "name": "Fern",
-    "url": "wss://fern.best/wisp/",
-    "group": "independent",
-    "baseline": 379,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-05",
-    "name": "vibeOS",
-    "url": "wss://vibeos.sh/api/wisp/",
-    "group": "independent",
-    "baseline": 407,
-    "mc": false,
-    "backend": null,
-    "eagler": "mc-blocked"
   },
   {
     "id": "ind-06",
@@ -140,16 +110,6 @@
     "eagler": "ok"
   },
   {
-    "id": "ind-15",
-    "name": "Zakaon",
-    "url": "wss://zakaon.top/wisp/",
-    "group": "independent",
-    "baseline": 655,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
     "id": "ind-16",
     "name": "Vela Wisp (Render)",
     "url": "wss://vela-wisp.onrender.com/",
@@ -180,31 +140,11 @@
     "eagler": "ok"
   },
   {
-    "id": "ind-19",
-    "name": "yashsurjuse HuggingFace",
-    "url": "wss://yashsurjuse-wisp.hf.space/",
-    "group": "independent",
-    "baseline": 790,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
     "id": "ind-20",
     "name": "Liventcord (Koyeb)",
     "url": "wss://hurt-agata-liventcord-api-7072e9a6.koyeb.app/wisp/",
     "group": "independent",
     "baseline": 796,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-21",
-    "name": "purnhab68 HuggingFace",
-    "url": "wss://purnhab68-gitea.hf.space/",
-    "group": "independent",
-    "baseline": 829,
     "mc": true,
     "backend": null,
     "eagler": "ok"
@@ -257,7 +197,7 @@
     "baseline": 1213,
     "mc": true,
     "backend": null,
-    "eagler": "ok"
+    "eagler": "origin-blocked"
   },
   {
     "id": "ind-27",
@@ -307,7 +247,7 @@
     "baseline": 10532,
     "mc": true,
     "backend": null,
-    "eagler": "dead"
+    "eagler": "ok"
   },
   {
     "id": "ind-32",
@@ -360,26 +300,6 @@
     "eagler": "ok"
   },
   {
-    "id": "ind-37",
-    "name": "Petezah Games",
-    "url": "wss://petezahgames.com/wisp/",
-    "group": "independent",
-    "baseline": 549,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-38",
-    "name": "15.204.116.230 backend",
-    "url": "wss://15.204.116.230.sslip.io/wisp/",
-    "group": "independent",
-    "baseline": 565,
-    "mc": true,
-    "backend": null,
-    "eagler": "ok"
-  },
-  {
     "id": "ind-39",
     "name": "Achromaon",
     "url": "wss://achromaon.top/wisp/",
@@ -387,7 +307,7 @@
     "baseline": 580,
     "mc": true,
     "backend": null,
-    "eagler": "dead"
+    "eagler": "ok"
   },
   {
     "id": "ind-40",
@@ -397,43 +317,6 @@
     "baseline": 666,
     "mc": true,
     "backend": null,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-41",
-    "name": "Aetheris",
-    "url": "wss://aetheris.win/wisp/",
-    "group": "independent",
-    "baseline": 749,
-    "mc": true,
-    "backend": null,
-    "eagler": "origin-blocked"
-  },
-  {
-    "id": "ind-42",
-    "name": "q13x US East",
-    "url": "wss://us-east.wisp.q13x.com/",
-    "group": "independent",
-    "baseline": 283,
-    "mc": true,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-43",
-    "name": "q13x SE Asia",
-    "url": "wss://se-asia.wisp.q13x.com/",
-    "group": "independent",
-    "baseline": 1719,
-    "mc": true,
-    "eagler": "ok"
-  },
-  {
-    "id": "ind-44",
-    "name": "Spark Kansas City",
-    "url": "wss://mci-wisp-node.sparkpowered.org/",
-    "group": "independent",
-    "baseline": 915,
-    "mc": true,
     "eagler": "ok"
   },
   {
@@ -479,7 +362,7 @@
     "group": "independent",
     "baseline": 448,
     "mc": true,
-    "eagler": "wisp-fail"
+    "eagler": "ok"
   },
   {
     "id": "ind-50",
@@ -2300,42 +2183,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-201",
-    "name": "15.204 alias 201",
-    "url": "wss://vjhu9s3wmw981ch0.www.e6t7zhqgjt3lllti.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 482,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-202",
-    "name": "15.204 alias 202",
-    "url": "wss://lvq4zz7ccxmcnkjw.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 517,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-203",
-    "name": "15.204 alias 203",
-    "url": "wss://r1jautfghligu7oj.www.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 574,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-204",
-    "name": "15.204 alias 204",
-    "url": "wss://www.www.elastic.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 605,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-205",
     "name": "51.222 alias 205",
     "url": "wss://sberbank.blablacar.wo7gra148hut3.oid76seqraqkbvwx.mvd.hi.stack.ddnsfree.com/wisp/",
@@ -2343,33 +2190,6 @@
     "baseline": 608,
     "mc": null,
     "backend": "51.222.206.184"
-  },
-  {
-    "id": "alias-206",
-    "name": "15.204 alias 206",
-    "url": "wss://4zh1vyly4sp6w931.mvl.15-204-116-230.plesk.page/wisp/",
-    "group": "alias",
-    "baseline": 620,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-207",
-    "name": "15.204 alias 207",
-    "url": "wss://www.beta.8v3rr2thnduxoka0.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 640,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-208",
-    "name": "15.204 alias 208",
-    "url": "wss://www.beta.www.10e1cdyf3z0bpmmx1l.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 646,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-209",
@@ -2381,15 +2201,6 @@
     "backend": "51.222.206.184"
   },
   {
-    "id": "alias-210",
-    "name": "15.204 alias 210",
-    "url": "wss://old.peorg55timyhpfpo4wlwq.15-204-116-230.swiya-n8n-f28718-101-47-13-2.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 703,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-211",
     "name": "URLScan alias 211",
     "url": "wss://www.www.www.www.www.staging.iphonenote.duckdns.org/wisp/",
@@ -2399,69 +2210,6 @@
     "backend": "URLScan alias"
   },
   {
-    "id": "alias-212",
-    "name": "15.204 alias 212",
-    "url": "wss://mvd.0update.mvl.15-204-116-230.plesk.page/wisp/",
-    "group": "alias",
-    "baseline": 731,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-213",
-    "name": "15.204 alias 213",
-    "url": "wss://www.www.beta.oragw4yqso0wzpbu7kdkhw.mvl.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 735,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-214",
-    "name": "15.204 alias 214",
-    "url": "wss://mvl.whm.15-204-116-230.plesk.page/wisp/",
-    "group": "alias",
-    "baseline": 736,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-215",
-    "name": "15.204 alias 215",
-    "url": "wss://demo.8o93fwkp4r49n837.www.td431g3wn24hgewz.15-204-116-230.155-248-236-127.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 738,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-216",
-    "name": "15.204 alias 216",
-    "url": "wss://old.peorg55timyhpfpo4wlwq.15-204-116-230.swiya-n8n-f28718-101-47-13-2.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 748,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-217",
-    "name": "15.204 alias 217",
-    "url": "wss://www.www.beta.oragw4yqso0wzpbu7kdkhw.mvl.whm.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 753,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-218",
-    "name": "15.204 alias 218",
-    "url": "wss://www.beta.455timyhpfpo4wlwq.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 777,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-219",
     "name": "GoInterstellar alias 219",
     "url": "wss://bntrlwww.anything.links.gointospace.app/wisp/",
@@ -2469,15 +2217,6 @@
     "baseline": 791,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-220",
-    "name": "15.204 alias 220",
-    "url": "wss://c0b3zoef4k98ngq8.www.15-204-116-230.118-145-160-199.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 794,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-221",
@@ -2534,15 +2273,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-227",
-    "name": "15.204 alias 227",
-    "url": "wss://joyio74wekzwtnm5.0sdp8aqicxqg7qg7.www.15-204-116-230.134-199-210-148.115-191-26-12.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 810,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-228",
     "name": "GoInterstellar alias 228",
     "url": "wss://astaging.www.en.www.exist33.ghfchujedujhbhre.links.gointospace.app/wisp/",
@@ -2570,33 +2300,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-231",
-    "name": "15.204 alias 231",
-    "url": "wss://qk1h241ht098ck6w.test.5j22sl10o6ya6b6a.15.204.116.230.nip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 815,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-232",
-    "name": "15.204 alias 232",
-    "url": "wss://qk1h241ht098ck6w.test.5j22sl10o6ya6b6a.15.204.116.230.nip.io/wisp/",
-    "group": "alias",
-    "baseline": 816,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-233",
-    "name": "15.204 alias 233",
-    "url": "wss://lvq4zz7ccxmcnkjw.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 817,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-234",
     "name": "GoInterstellar alias 234",
     "url": "wss://backend.wwwfirst.links.gointospace.app/wisp/",
@@ -2604,24 +2307,6 @@
     "baseline": 818,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-235",
-    "name": "15.204 alias 235",
-    "url": "wss://4zh1vyly4sp6w931.mvl.15-204-116-230.plesk.page/api/wisp/",
-    "group": "alias",
-    "baseline": 818,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-236",
-    "name": "15.204 alias 236",
-    "url": "wss://joyio74wekzwtnm5.0sdp8aqicxqg7qg7.www.15-204-116-230.134-199-210-148.115-191-26-12.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 819,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-237",
@@ -2750,15 +2435,6 @@
     "backend": "URLScan alias"
   },
   {
-    "id": "alias-251",
-    "name": "15.204 alias 251",
-    "url": "wss://mvl.whm.15-204-116-230.plesk.page/api/wisp/",
-    "group": "alias",
-    "baseline": 839,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-252",
     "name": "GoInterstellar alias 252",
     "url": "wss://aupdate.www.backend.exist33.ghfchujedujhbhre.links.gointospace.app/wisp/",
@@ -2766,15 +2442,6 @@
     "baseline": 840,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-253",
-    "name": "15.204 alias 253",
-    "url": "wss://www.beta.54yqso0wzpbu7kdkhw.mvl.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 841,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-254",
@@ -2795,15 +2462,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-256",
-    "name": "15.204 alias 256",
-    "url": "wss://c0b3zoef4k98ngq8.www.15-204-116-230.118-145-160-199.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 845,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-257",
     "name": "GoInterstellar alias 257",
     "url": "wss://baupdate.aupdate.9wwwdoes-no-exist33.anything.links.gointospace.app/wisp/",
@@ -2811,51 +2469,6 @@
     "baseline": 849,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-258",
-    "name": "15.204 alias 258",
-    "url": "wss://www.beta.455timyhpfpo4wlwq.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 849,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-259",
-    "name": "15.204 alias 259",
-    "url": "wss://www.beta.6lugkyiexiyjbw0sgd6x583odys.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 851,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-260",
-    "name": "15.204 alias 260",
-    "url": "wss://www.beta.www.10e1cdyf3z0bpmmx1l.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 854,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-261",
-    "name": "15.204 alias 261",
-    "url": "wss://54wg7kzr2a674z0e8f.update.whm.15-204-116-230.anyip.dev/wisp/",
-    "group": "alias",
-    "baseline": 854,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-262",
-    "name": "15.204 alias 262",
-    "url": "wss://www.beta.8v3rr2thnduxoka0.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 856,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-263",
@@ -2867,51 +2480,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-264",
-    "name": "15.204 alias 264",
-    "url": "wss://54wg7kzr2a674z0e8f.update.whm.15-204-116-230.anyip.dev/api/wisp/",
-    "group": "alias",
-    "baseline": 857,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-265",
-    "name": "15.204 alias 265",
-    "url": "wss://www.www.kibana.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 866,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-266",
-    "name": "15.204 alias 266",
-    "url": "wss://www.www.kibana.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 869,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-267",
-    "name": "15.204 alias 267",
-    "url": "wss://627ffhy5xksfbdtz.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 871,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-268",
-    "name": "15.204 alias 268",
-    "url": "wss://www.www.www.beta.www.08v3rr2thnduxoka0.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 871,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-269",
     "name": "GoInterstellar alias 269",
     "url": "wss://api.www.dev.www.anything.links.gointospace.app/wisp/",
@@ -2921,24 +2489,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-270",
-    "name": "15.204 alias 270",
-    "url": "wss://mvd.0update.mvl.15-204-116-230.plesk.page/api/wisp/",
-    "group": "alias",
-    "baseline": 885,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-271",
-    "name": "15.204 alias 271",
-    "url": "wss://a0lpzzeia1eg2pgf.www.03rqi52w6cbceknoe.15-204-116-230.15-206-249-170.101-96-235-187.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 886,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-272",
     "name": "GoInterstellar alias 272",
     "url": "wss://does-no-exist33.dev.eeeehgvjf.links.gointospace.app/wisp/",
@@ -2946,33 +2496,6 @@
     "baseline": 905,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-273",
-    "name": "15.204 alias 273",
-    "url": "wss://627ffhy5xksfbdtz.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 908,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-274",
-    "name": "15.204 alias 274",
-    "url": "wss://beta.fmlsvpoye0avau2j9l4kb.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 916,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-275",
-    "name": "15.204 alias 275",
-    "url": "wss://www.tmflncxumj6lpk7r.15.204.116.230.nip.io/wisp/",
-    "group": "alias",
-    "baseline": 919,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-276",
@@ -2993,15 +2516,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-278",
-    "name": "15.204 alias 278",
-    "url": "wss://demo.8o93fwkp4r49n837.www.td431g3wn24hgewz.15-204-116-230.155-248-236-127.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 927,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-279",
     "name": "GoInterstellar alias 279",
     "url": "wss://does-no-exist33.dev.does-no-exist33.wwwghfchujedujhbhre.links.gointospace.app/wisp/",
@@ -3018,24 +2532,6 @@
     "baseline": 943,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-281",
-    "name": "15.204 alias 281",
-    "url": "wss://www.d1qjwsi16gy1hht8.www.067pr7oqyfw77fc8.15-204-116-230.155-248-236-127.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 947,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-282",
-    "name": "15.204 alias 282",
-    "url": "wss://g6whhzzd3ii6rbtw.15-204-116-230.3-128-69-202.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 949,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-283",
@@ -3092,15 +2588,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-289",
-    "name": "15.204 alias 289",
-    "url": "wss://beta.8v3rr2thnduxoka0.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 969,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-290",
     "name": "GoInterstellar alias 290",
     "url": "wss://does-no-exist33.dev.dev.ghfchujedujhbhre.links.gointospace.app/wisp/",
@@ -3128,15 +2615,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-293",
-    "name": "15.204 alias 293",
-    "url": "wss://www.d1qjwsi16gy1hht8.www.067pr7oqyfw77fc8.15-204-116-230.155-248-236-127.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 990,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-294",
     "name": "GoInterstellar alias 294",
     "url": "wss://does-no-exist33.en.eeeehgvjf.links.gointospace.app/wisp/",
@@ -3153,15 +2631,6 @@
     "baseline": 994,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-296",
-    "name": "15.204 alias 296",
-    "url": "wss://www.beta.6lugkyiexiyjbw0sgd6x583odys.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 997,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-297",
@@ -3218,15 +2687,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-303",
-    "name": "15.204 alias 303",
-    "url": "wss://beta.fmlsvpoye0avau2j9l4kb.whm.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1019,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-304",
     "name": "GoInterstellar alias 304",
     "url": "wss://api.www.does-no-exist33.en.hfhdgsvdhsbsfjbfbfhdvd.links.gointospace.app/wisp/",
@@ -3254,15 +2714,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-307",
-    "name": "15.204 alias 307",
-    "url": "wss://www.beta.54yqso0wzpbu7kdkhw.mvl.whm.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1026,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-308",
     "name": "GoInterstellar alias 308",
     "url": "wss://dev.dev.hsdlksldkf.links.gointospace.app/wisp/",
@@ -3270,15 +2721,6 @@
     "baseline": 1031,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-309",
-    "name": "15.204 alias 309",
-    "url": "wss://c0b3zoef4k98ngq8.www.15-204-116-230.swiya-n8n-f28718-101-47-13-2.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1033,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-310",
@@ -3297,15 +2739,6 @@
     "baseline": 1035,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-312",
-    "name": "15.204 alias 312",
-    "url": "wss://www.beta.610bsp2cixtm911n1sv.whm.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1037,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-313",
@@ -3342,15 +2775,6 @@
     "baseline": 1040,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-317",
-    "name": "15.204 alias 317",
-    "url": "wss://www.www.www.beta.www.08v3rr2thnduxoka0.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1040,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-318",
@@ -3398,24 +2822,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-323",
-    "name": "15.204 alias 323",
-    "url": "wss://www.tmflncxumj6lpk7r.15.204.116.230.nip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1055,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-324",
-    "name": "15.204 alias 324",
-    "url": "wss://staging.1mvd.15-204-116-230.plesk.page/api/wisp/",
-    "group": "alias",
-    "baseline": 1055,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-325",
     "name": "GoInterstellar alias 325",
     "url": "wss://app.does-no-exist33.anything.links.gointospace.app/wisp/",
@@ -3461,15 +2867,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-330",
-    "name": "15.204 alias 330",
-    "url": "wss://www.news.www.10www.c0b3zoef4k98ngq8.www.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1068,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-331",
     "name": "GoInterstellar alias 331",
     "url": "wss://app.www.does-no-exist33.anything.links.gointospace.app/wisp/",
@@ -3497,15 +2894,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-334",
-    "name": "15.204 alias 334",
-    "url": "wss://www.news.www.10www.c0b3zoef4k98ngq8.www.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1071,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-335",
     "name": "GoInterstellar alias 335",
     "url": "wss://api.www.dev.wwwghfchujedujhbhre.links.gointospace.app/wisp/",
@@ -3531,33 +2919,6 @@
     "baseline": 1075,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-338",
-    "name": "15.204 alias 338",
-    "url": "wss://www.beta.610bsp2cixtm911n1sv.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1076,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-339",
-    "name": "15.204 alias 339",
-    "url": "wss://g6whhzzd3ii6rbtw.15-204-116-230.3-128-69-202.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1078,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-340",
-    "name": "15.204 alias 340",
-    "url": "wss://beta.8v3rr2thnduxoka0.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1080,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-341",
@@ -3794,15 +3155,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-367",
-    "name": "15.204 alias 367",
-    "url": "wss://www.ev3gazq89rpm5gz9.www.plzqawhm.whm.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1096,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-368",
     "name": "GoInterstellar alias 368",
     "url": "wss://dev.www.does-no-exist33.dev.eeeehgvjf.links.gointospace.app/wisp/",
@@ -3848,15 +3200,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-373",
-    "name": "15.204 alias 373",
-    "url": "wss://www.ev3gazq89rpm5gz9.www.plzqawhm.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1107,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-374",
     "name": "GoInterstellar alias 374",
     "url": "wss://dev.wwwfirst.links.gointospace.app/wisp/",
@@ -3864,24 +3207,6 @@
     "baseline": 1108,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-375",
-    "name": "15.204 alias 375",
-    "url": "wss://staging.1mvd.15-204-116-230.plesk.page/wisp/",
-    "group": "alias",
-    "baseline": 1109,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
-    "id": "alias-376",
-    "name": "15.204 alias 376",
-    "url": "wss://www.www.ev3gazq89rpm5gz9.www.plzqawhm.whm.15-204-116-230.sslip.io/wisp/",
-    "group": "alias",
-    "baseline": 1115,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-377",
@@ -3902,15 +3227,6 @@
     "backend": "gointospace.app"
   },
   {
-    "id": "alias-379",
-    "name": "15.204 alias 379",
-    "url": "wss://c0b3zoef4k98ngq8.www.15-204-116-230.swiya-n8n-f28718-101-47-13-2.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1121,
-    "mc": null,
-    "backend": "15.204.116.230"
-  },
-  {
     "id": "alias-380",
     "name": "URLScan alias 380",
     "url": "wss://www.www.www.www.www.bhqryzpn.iphonenote.duckdns.org/wisp/",
@@ -3927,15 +3243,6 @@
     "baseline": 1125,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-382",
-    "name": "15.204 alias 382",
-    "url": "wss://ckqy7ndvns10wvgo.e6t7zhqgjt3lllti.15-204-116-230.115-191-26-12.101-96-196-120.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1126,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-383",
@@ -4071,15 +3378,6 @@
     "baseline": 1176,
     "mc": null,
     "backend": "gointospace.app"
-  },
-  {
-    "id": "alias-398",
-    "name": "15.204 alias 398",
-    "url": "wss://www.www.elastic.15-204-116-230.sslip.io/api/wisp/",
-    "group": "alias",
-    "baseline": 1177,
-    "mc": null,
-    "backend": "15.204.116.230"
   },
   {
     "id": "alias-399",
@@ -4277,15 +3575,6 @@
     "id": "ind-65"
   },
   {
-    "name": "hf37beb.gsemma.com",
-    "url": "wss://hf37beb.gsemma.com/wisp",
-    "group": "independent",
-    "baseline": 493,
-    "mc": true,
-    "eagler": "ok",
-    "id": "ind-66"
-  },
-  {
     "name": "hf5948e.eclipsecastello.net",
     "url": "wss://hf5948e.eclipsecastello.net/wisp",
     "group": "independent",
@@ -4302,15 +3591,6 @@
     "mc": true,
     "eagler": "ok",
     "id": "ind-68"
-  },
-  {
-    "name": "shasta-lite.vercel.app",
-    "url": "wss://shasta-lite.vercel.app/wisp",
-    "group": "independent",
-    "baseline": 1152,
-    "mc": true,
-    "eagler": "ok",
-    "id": "ind-69"
   },
   {
     "name": "wisp.baby",

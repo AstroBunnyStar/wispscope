@@ -10,12 +10,12 @@ This is a testing tool, not a proxy. The page itself has no backend and does not
 
 ## Current data
 
-The generated scanner contains **480 relay URLs**:
+The generated scanner contains **401 relay URLs**:
 
-- **71 independent endpoints** in `wisp-relays/independent-71.txt`
-- **409 aliases** in `wisp-relays/scanner-relays-454.json`
-- **1,082 verified URLs** including the wider alias pool in `wisp-relays/verified-total.txt`
-- **63 of the 71** independent endpoints also pass the Eaglercraft check (launcher Origin + Minecraft 25565) in `wisp-relays/eagler-compat.json`
+- **57 independent endpoints** in `wisp-relays/independent-57.txt`
+- **344 aliases** in `wisp-relays/scanner-relays-454.json`
+- **1,003 verified URLs** including the wider alias pool in `wisp-relays/verified-total.txt`
+- **53 of the 57** independent endpoints also pass the Eaglercraft check (launcher Origin + Minecraft 25565) in `wisp-relays/eagler-compat.json`
 
 Aliases are working hostnames that share a known backend or operator with another entry. They are useful as fallbacks, but they do not add independent redundancy. The discovery notes and verification results are in [`wisp-relays/README-new-relays.md`](wisp-relays/README-new-relays.md).
 
@@ -73,50 +73,56 @@ It rewrites the `eagler` field on independent entries from `eagler-compat.json`,
 
 ## Adding these relays to GUST
 
-GUST is a single-file Wisp browser by Nautilus Labs:
+GUST is a single-file web proxy from Nautilus Labs:
 
-- Hosted SVG app: <https://cdn.jsdelivr.net/gh/nautilus-os/GUST@latest/svg/site.svg>
-- Source repository: <https://github.com/nautilus-os/GUST>
+- Source repository and app: <https://github.com/nautilus-os/GUST> (`index.html`)
+- GUST's README says to use `index.html` from the repository, not the older SVG links.
 
-GUST does **not** have a relay-list UI with unlimited entries. It supports one active Wisp server and one fallback server. You can point those two slots at any endpoints from the scanner.
+The current GUST has two transports and one shared pool:
 
-The scanner includes a compact **Use with GUST** panel. It defaults to HydroVolter as the primary and Speedster as the fallback, lets you choose any of the 71 independent endpoints, and copies either URL with one click.
+- **WISP** — WebSocket relays with `wss://` URLs. Every relay in this scanner is a WISP relay.
+- **Bare v3** — plain HTTPS servers with `https://` URLs and no WebSocket. GUST marks this transport as experimental. You can turn it on in Hybrid mode (WISP + Bare v3 together) or Bare-only mode (strict, no `wss://`).
+- **Smart Pool** — an adaptive scheduler that picks the fastest server in the pool by live transfer rate and latency. It also lowers its concurrency limit and backs off when a server returns `429`.
 
-### Use the built-in Settings UI
+WISP relays from WispScope belong in GUST's WISP fields and in the WISP part of its pool list. They are not Bare v3 servers, so do not put them in the Bare fields.
 
-1. Open the hosted GUST app.
-2. Open **Settings** (the gear icon).
-3. Go to **Connection → WISP Server**.
-4. Paste a `wss://…` URL from `wisp-relays/independent-71.txt`, then click the checkmark to save and apply it.
-5. Go to **Fallback**, enable fallback, paste a different relay into **Fallback WISP URL**, and save it.
-6. Browse through GUST and check the request log. If the primary fails, GUST retries and then switches to the fallback.
+The scanner has a **Use with GUST** panel. It gives one relay for **WISP Server URL**, one for **Fallback WISP Server**, and a copy-ready `.txt` list of all independent relays (one `wss://` URL per line) that GUST's list importer accepts.
 
-For redundancy, use two independent endpoints from different operators. Do not pair a primary with an alias that points at the same backend.
+### Use the Settings UI
 
-The primary is stored in `localStorage` as `gust:wisp:v1`; the fallback uses `gust:fallback:wisp` and is enabled with `gust:fallback:enabled`. The settings are local to the origin where GUST is loaded.
+All settings are in **Settings**. Values are stored in `localStorage` for the origin where you load GUST.
+
+1. Open GUST (`index.html`) and open **Settings**.
+2. Select **Connection** on the left.
+3. Under **WISP Server URL**, paste a `wss://…` relay from the scanner or from `wisp-relays/independent-57.txt`. Click the checkmark to save and apply it. This is stored in `gust:wisp:v1`. The Reset button returns to the built-in default `wss://wisp.freewisp.org/` (the `DEFAULT_WISP` value in the source).
+4. Optional: in **Custom WISP Links**, type a label and a URL, then click **Add & Use**. GUST stores your list in `gust:wisp:customlinks:v1` as a JSON array of `{name, url}` objects. It also makes that link the active server in `gust:wisp:v1`. The input accepts a full `wss://…` URL or a bare domain; GUST adds `wss://` and `/wisp/` when they are missing.
+5. To use many relays, stay on **Connection** and scroll to **Server Pool & List (WISP + Bare)**.
+   - Turn on **Enable Smart Pool** (`gust:wisp:poolmode:v1`). Without it, GUST uses the single active WISP server.
+   - In **Import Server List (WISP / Bare)**, click **Upload File** or drop a file on the box. GUST accepts `.csv`, `.json`, `.md`, and `.txt` files and imports WISP and Bare v3 sections from the same file. For the scanner list, use the `.txt` format: one `wss://` URL per line. GUST puts those URLs in the WISP pool and saves them in `gust:wisp:imported:v1`. `https://` URLs in a file go to the Bare pool (`gust:bare:imported:v1`).
+   - The **Only import UP servers (skip DOWN)** box is on by default. A plain URL list has no status column, so each line counts as UP.
+   - Use the **All / WISP / BARE** buttons to filter the pool. Click a row to switch to that server, or use **Use Fastest** to pick the best one.
+6. Optional: select **Fallback** on the left. Turn on **Enable fallback on load error** (`gust:fallback:enabled`, stored as `'0'` when off) and put a second, independent relay in **Fallback WISP Server** (`gust:fallback:wisp`). The built-in fallback is `wss://mages.io/wisp/`. The retry controls below it set `gust:fallback:retries`, `gust:fallback:delay`, `gust:fallback:5xx`, `gust:fallback:timeout`, and `gust:fallback:dns`.
+7. For redundancy, pick independent relays from different operators. Do not pair a relay with an alias of the same backend.
+
+### Bare v3 and Hybrid mode
+
+In **Settings → Connection**, the BARE v3 area has these controls:
+
+- **Enable Bare v3 (Hybrid WISP + Bare)** — `gust:bare:enabled:v1`. Runs `https://` Bare v3 servers next to `wss://` WISP relays.
+- **Bare-only mode (strict — no wss://)** — `gust:bare:only:v1`. Blocks WISP and uses only Bare v3 servers.
+- **Bare Server URL (v3)** — `gust:bare:url:v1`. Put an `https://…/bare/` URL here. The built-in presets in the source are `https://definitelyscience.com/bare/`, `https://mages.io/bare/`, and `https://lichology.com/bare/`.
+- **Custom Bare v3 Links** — `gust:bare:customlinks:v1`. Works like Custom WISP Links: label, URL, **Add & Use**.
+
+WispScope only tests WISP relays. It does not test Bare v3 servers, so it does not supply any `https://…/bare/` URLs.
 
 ### Change the hard-coded default (fork)
 
-The hosted `site.svg` is only the HTML wrapper. Its relay configuration lives in `svg/static/js.js`, which `site.svg` loads relative to itself. Editing only `site.svg` will not change the default relay.
-
-To make a relay the default in your own GUST deployment:
-
 1. Fork `nautilus-os/GUST`.
-2. Edit `svg/static/js.js`.
-3. Replace the default `wss://wisp.rhw.one/wisp/` value in the `let WISP = …` initialization with your chosen relay.
-4. Replace the reset default in the `wispReset` handler as well, so **Reset** returns to the same relay.
-5. If you also publish the standalone `index.html` build, make the same replacement there.
-6. Commit and use your fork's jsDelivr URL:
-
-   ```text
-   https://cdn.jsdelivr.net/gh/<your-user>/GUST@latest/svg/site.svg
-   ```
-
-`@latest` can be cached by jsDelivr. If the old relay still appears, purge the jsDelivr cache or pin a commit/tag instead of `@latest`.
-
-### More than two relays
-
-To expose a larger relay picker you would need to modify GUST's settings UI and connection code; the stock app has no array of selectable relays. A simpler workflow is to keep the two best independent relays in GUST and use this scanner to rotate them when one becomes slow or unavailable.
+2. In `index.html`, change `DEFAULT_WISP` from `wss://wisp.freewisp.org/` to your relay. The Reset button uses this value.
+3. If you want another fallback, change `DEFAULT_FALLBACK_WISP` (currently `wss://mages.io/wisp/`).
+4. To change the built-in pool or Bare presets, edit `WISP_POOL_DEFAULTS`, `BARE_PRESETS`, and `DEFAULT_BARE`.
+5. GUST's README says `index.html` is the current app and the SVG build is older. If you use the SVG build, make the same changes in its files.
+6. Commit your fork and open its `index.html`. Serve it from a static host if you want a link you can share.
 
 ## Adding or updating a relay here
 
